@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semiología Osteoarticular — Guía Completa</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e0e0f;
+    --bg2: #161618;
+    --bg3: #1e1e21;
+    --border: #2a2a2e;
+    --border2: #3a3a3f;
+    --text: #e8e8ec;
+    --text2: #9898a8;
+    --text3: #5a5a6a;
+    --accent: #4f8ef7;
+    --accent2: #2d5fd4;
+    --green: #3ecf8e;
+    --amber: #f5a623;
+    --red: #f06060;
+    --purple: #a78bfa;
+    --teal: #2dd4bf;
+    --coral: #fb923c;
+    --font: 'IBM Plex Sans', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0;
+    width: 260px; height: 100vh;
+    background: var(--bg2);
+    border-right: 1px solid var(--border);
+    overflow-y: auto;
+    z-index: 100;
+    padding: 1.5rem 0;
+  }
+  nav .logo {
+    padding: 0 1.5rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1rem;
+  }
+  nav .logo span {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  nav .logo h1 { font-size: 15px; font-weight: 600; color: var(--text); line-height: 1.3; }
+  nav ul { list-style: none; }
+  nav ul li a {
+    display: block;
+    padding: 6px 1.5rem;
+    font-size: 13px;
+    color: var(--text2);
+    text-decoration: none;
+    transition: color .15s, background .15s;
+    border-left: 2px solid transparent;
+  }
+  nav ul li a:hover { color: var(--text); background: var(--bg3); }
+  nav ul li a.active { color: var(--accent); border-left-color: var(--accent); }
+  nav ul li.section-label {
+    padding: 1rem 1.5rem .25rem;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--text3);
+  }
+
+  /* MAIN */
+  main {
+    margin-left: 260px;
+    max-width: 900px;
+    padding: 3rem 3rem 6rem;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 3rem 0 2rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 3rem;
+  }
+  .hero .badge {
+    display: inline-block;
+    background: rgba(79,142,247,.12);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+  }
+  .hero h1 { font-size: 36px; font-weight: 600; line-height: 1.2; margin-bottom: .75rem; }
+  .hero p { color: var(--text2); font-size: 16px; max-width: 600px; }
+
+  /* SECTION */
+  section { margin-bottom: 4rem; scroll-margin-top: 2rem; }
+  section > h2 {
+    font-size: 22px; font-weight: 600;
+    color: var(--text);
+    margin-bottom: .5rem;
+    padding-bottom: .75rem;
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 10px;
+  }
+  section > h2 .tag {
+    font-size: 10px; font-weight: 600; letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 3px 8px; border-radius: 3px;
+    background: rgba(79,142,247,.12); color: var(--accent);
+  }
+  h3 {
+    font-size: 16px; font-weight: 600; color: var(--text);
+    margin: 2rem 0 .75rem;
+    display: flex; align-items: center; gap: 8px;
+  }
+  h3::before {
+    content: '';
+    display: inline-block;
+    width: 3px; height: 16px;
+    background: var(--accent);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  h4 { font-size: 14px; font-weight: 600; color: var(--text2); margin: 1.25rem 0 .5rem; text-transform: uppercase; letter-spacing: .06em; }
+  p { color: var(--text2); margin-bottom: .75rem; }
+  p strong { color: var(--text); font-weight: 500; }
+  ul, ol { padding-left: 1.25rem; color: var(--text2); }
+  li { margin-bottom: .3rem; }
+  li strong { color: var(--text); font-weight: 500; }
+
+  /* CARDS */
+  .card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin: 1rem 0;
+  }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    margin: 1rem 0;
+  }
+  .card h4 { margin-top: 0; }
+
+  /* MANIOBRA CARD */
+  .maniobra {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+  }
+  .maniobra .titulo {
+    font-size: 15px; font-weight: 600; color: var(--text);
+    margin-bottom: .75rem;
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .maniobra .titulo .badge-maniobra {
+    font-size: 10px; font-weight: 600; letter-spacing: .08em;
+    text-transform: uppercase; padding: 2px 8px; border-radius: 3px;
+  }
+  .maniobra .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: .75rem 0; }
+  .maniobra .campo label {
+    display: block; font-size: 10px; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--text3); margin-bottom: 4px;
+  }
+  .maniobra .campo p { margin: 0; font-size: 13.5px; color: var(--text2); }
+  .maniobra .campo p strong { color: var(--text); }
+  .logica {
+    background: rgba(79,142,247,.06);
+    border: 1px solid rgba(79,142,247,.2);
+    border-radius: 6px;
+    padding: .75rem 1rem;
+    margin-top: .75rem;
+    font-size: 13px;
+    color: var(--text2);
+  }
+  .logica strong { color: var(--accent); }
+
+  /* VIDEO */
+  .video-slot {
+    background: var(--bg3);
+    border: 1px dashed var(--border2);
+    border-radius: 8px;
+    padding: .85rem 1rem;
+    margin: .75rem 0;
+    display: flex; align-items: center; gap: 10px;
+    font-size: 13px; color: var(--text3);
+  }
+  .video-slot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  .video-slot a:hover { text-decoration: underline; }
+  .video-icon {
+    width: 32px; height: 32px;
+    background: rgba(79,142,247,.1);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 14px;
+  }
+
+  /* IMAGE SLOT */
+  .img-slot {
+    background: var(--bg3);
+    border: 1px dashed var(--border2);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: .75rem 0;
+    text-align: center;
+    color: var(--text3);
+    font-size: 13px;
+  }
+  .img-slot .img-label {
+    font-size: 11px; font-weight: 600; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--text3); margin-bottom: 6px;
+  }
+  .img-slot img { max-width: 100%; border-radius: 6px; display: block; margin: 0 auto; }
+
+  /* TABLE */
+  .tabla-wrapper { overflow-x: auto; margin: 1rem 0; }
+  table {
+    width: 100%; border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  th {
+    background: var(--bg3);
+    color: var(--text2);
+    font-weight: 600; font-size: 11px; letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 10px 14px; text-align: left;
+    border: 1px solid var(--border);
+  }
+  td {
+    padding: 9px 14px;
+    border: 1px solid var(--border);
+    color: var(--text2);
+    vertical-align: top;
+  }
+  td strong { color: var(--text); font-weight: 500; }
+  tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+
+  /* ALERT BOXES */
+  .alert {
+    border-radius: 8px; padding: .85rem 1.1rem; margin: 1rem 0;
+    font-size: 13.5px; display: flex; gap: 10px; align-items: flex-start;
+  }
+  .alert-icon { flex-shrink: 0; font-size: 16px; margin-top: 1px; }
+  .alert.danger { background: rgba(240,96,96,.08); border: 1px solid rgba(240,96,96,.25); color: #f9a8a8; }
+  .alert.warn { background: rgba(245,166,35,.08); border: 1px solid rgba(245,166,35,.25); color: #fcd08a; }
+  .alert.info { background: rgba(79,142,247,.08); border: 1px solid rgba(79,142,247,.25); color: #93bbf9; }
+  .alert.success { background: rgba(62,207,142,.08); border: 1px solid rgba(62,207,142,.25); color: #86e8c0; }
+
+  /* BADGE COLORS */
+  .b-green { background: rgba(62,207,142,.12); color: var(--green); }
+  .b-amber { background: rgba(245,166,35,.12); color: var(--amber); }
+  .b-red { background: rgba(240,96,96,.12); color: var(--red); }
+  .b-purple { background: rgba(167,139,250,.12); color: var(--purple); }
+  .b-teal { background: rgba(45,212,191,.12); color: var(--teal); }
+  .b-coral { background: rgba(251,146,60,.12); color: var(--coral); }
+  .b-blue { background: rgba(79,142,247,.12); color: var(--accent); }
+
+  /* STEP LIST */
+  .steps { list-style: none; padding: 0; counter-reset: steps; }
+  .steps li {
+    counter-increment: steps;
+    padding: .5rem 0 .5rem 2.5rem;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    color: var(--text2);
+    font-size: 14px;
+  }
+  .steps li:last-child { border-bottom: none; }
+  .steps li::before {
+    content: counter(steps);
+    position: absolute; left: 0; top: .45rem;
+    width: 22px; height: 22px;
+    background: var(--accent2);
+    color: white;
+    font-size: 11px; font-weight: 600;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* POSITIVO NEGATIVO */
+  .pos-neg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: .75rem 0; }
+  .pos-neg .pos {
+    background: rgba(62,207,142,.06);
+    border: 1px solid rgba(62,207,142,.2);
+    border-radius: 6px; padding: .6rem .85rem;
+    font-size: 13px;
+  }
+  .pos-neg .neg {
+    background: rgba(240,96,96,.06);
+    border: 1px solid rgba(240,96,96,.2);
+    border-radius: 6px; padding: .6rem .85rem;
+    font-size: 13px;
+  }
+  .pos-neg label { display: block; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+  .pos-neg .pos label { color: var(--green); }
+  .pos-neg .neg label { color: var(--red); }
+
+  /* CLASIFICACION */
+  .clasif-item {
+    display: flex; gap: 12px; align-items: flex-start;
+    padding: .75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .clasif-item:last-child { border-bottom: none; }
+  .clasif-badge {
+    flex-shrink: 0;
+    min-width: 70px; text-align: center;
+    padding: 4px 10px; border-radius: 4px;
+    font-size: 11px; font-weight: 600; letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { display: none; }
+    main { margin-left: 0; padding: 1.5rem 1rem 4rem; }
+    .maniobra .grid-2 { grid-template-columns: 1fr; }
+    .pos-neg { grid-template-columns: 1fr; }
+  }
+
+  /* SCROLL NAV HIGHLIGHT */
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: var(--bg2); }
+  ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <span>Semiología Médica</span>
+    <h1>Sistema Osteoarticular</h1>
+  </div>
+  <ul>
+    <li class="section-label">Enfoque general</li>
+    <li><a href="#enfoque">Enfoque del paciente</a></li>
+    <li><a href="#anamnesis">Anamnesis dirigida</a></li>
+    <li class="section-label">Columna</li>
+    <li><a href="#cervical">Columna cervical</a></li>
+    <li><a href="#plexo">Plexo braquial</a></li>
+    <li><a href="#dorsolumbar">Columna dorsolumbar</a></li>
+    <li class="section-label">Miembro superior</li>
+    <li><a href="#hombro">Hombro</a></li>
+    <li><a href="#codo">Codo</a></li>
+    <li><a href="#muneca">Muñeca y mano</a></li>
+    <li class="section-label">Miembro inferior</li>
+    <li><a href="#cadera">Cadera</a></li>
+    <li><a href="#rodilla">Rodilla</a></li>
+    <li><a href="#tobillo">Tobillo y pie</a></li>
+    <li class="section-label">Patología</li>
+    <li><a href="#infecciones">Infecciones articulares</a></li>
+    <li><a href="#esguinces">Esguinces</a></li>
+    <li><a href="#luxaciones">Luxaciones</a></li>
+    <li><a href="#fracturas">Fracturas</a></li>
+    <li><a href="#autoinmunes">Enfermedades autoinmunes</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="badge">Guía de estudio · Parcial</div>
+    <h1>Semiología Osteoarticular</h1>
+    <p>Enfoque clínico completo: anamnesis, examen físico, maniobras, correlación clínica y patologías clave del sistema musculoesquelético.</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- ENFOQUE GENERAL -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="enfoque">
+    <h2>Enfoque del paciente <span class="tag">Base</span></h2>
+
+    <div class="alert info">
+      <span class="alert-icon">💡</span>
+      <div><strong>Pregunta crítica inicial:</strong> ¿El cuadro está asociado a trauma? Esto bifurca inmediatamente el enfoque diagnóstico.</div>
+    </div>
+
+    <h3>Clasificación del dolor</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Característica</th><th>Dolor mecánico</th><th>Dolor inflamatorio</th></tr>
+        <tr><td>Inicio</td><td>Con la actividad</td><td>Reposo o madrugada</td></tr>
+        <tr><td>Alivio</td><td>Reposo</td><td>Movimiento / ejercicio</td></tr>
+        <tr><td>Rigidez matutina</td><td>&lt; 30 min</td><td>&gt; 1 hora (clave de AR)</td></tr>
+        <tr><td>Ejemplo</td><td>Artrosis</td><td>AR, espondilitis, LES</td></tr>
+      </table>
+    </div>
+
+    <h3>Patrón evolutivo</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Patrón</th><th>Descripción</th><th>Enfermedades</th></tr>
+        <tr><td><strong>Autolimitado</strong></td><td>Se resuelve solo</td><td>Gota, seudogota</td></tr>
+        <tr><td><strong>Aditivo</strong></td><td>Suma articulaciones, conserva previas</td><td>AR, LES</td></tr>
+        <tr><td><strong>Migratorio</strong></td><td>Se mueve, abandona articulaciones previas</td><td>Fiebre reumática, LES</td></tr>
+        <tr><td><strong>Recurrente</strong></td><td>Episodios separados</td><td>Behçet, espondiloartropatías</td></tr>
+      </table>
+    </div>
+
+    <h3>Respuesta al tratamiento — pista diagnóstica</h3>
+    <div class="card-grid">
+      <div class="card"><h4>AAS mejora</h4><p>→ <strong>Fiebre reumática</strong></p></div>
+      <div class="card"><h4>Corticoides mejoran</h4><p>→ <strong>Polimialgia reumática</strong></p></div>
+      <div class="card"><h4>Colchicina mejora</h4><p>→ <strong>Gota</strong></p></div>
+    </div>
+
+    <h3>Capacidad funcional ACR</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Grado</th><th>Descripción</th></tr>
+        <tr><td><strong>I</strong></td><td>Capacidad completa</td></tr>
+        <tr><td><strong>II</strong></td><td>Trabaja con molestias</td></tr>
+        <tr><td><strong>III</strong></td><td>Limita trabajo, conserva autocuidado</td></tr>
+        <tr><td><strong>IV</strong></td><td>Dependencia total</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- ANAMNESIS -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="anamnesis">
+    <h2>Anamnesis dirigida <span class="tag">Base</span></h2>
+
+    <div class="maniobra" style="border-left-color: var(--purple);">
+      <div class="titulo">Las 5 preguntas clave del dolor osteoarticular</div>
+      <div class="card-grid">
+        <div><h4>¿Dónde duele?</h4><p>Generalizado → fibromialgia. Localizado → trauma/artritis. Recuerda: dolor referido (cadera → rodilla).</p></div>
+        <div><h4>¿Cuándo aparece?</h4><p>Con actividad → mecánico. En madrugada → inflamatorio.</p></div>
+        <div><h4>¿Cómo empezó?</h4><p>Agudo → séptica/gota. Gradual → AR, artritis reactivas.</p></div>
+        <div><h4>¿Cómo es?</h4><p>Superficial (punzante/urente). Profundo (sordo, mal localizado).</p></div>
+        <div><h4>Manifestaciones asociadas</h4><p>Fiebre + pérdida de peso → inflamatorio/infeccioso. Lesiones cutáneas → LES, psoriasis.</p></div>
+      </div>
+    </div>
+
+    <h3>Signos inflamatorios locales</h3>
+    <div class="alert warn">
+      <span class="alert-icon">⚠️</span>
+      <div><strong>Tumor, Rubor, Calor, Dolor, Impotencia funcional.</strong> La rigidez matutina &gt;1 hora es el signo cardinal de inflamación sinovial activa.</div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- COLUMNA CERVICAL -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="cervical">
+    <h2>Columna cervical <span class="tag">Región</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Postura de la cabeza, asimetría de hombros</li>
+      <li>Posición antálgica (inclinación por contractura o hernia)</li>
+      <li>Atrofia de musculatura paravertebral cervical</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Apófisis espinosas C1–C7 (dolor → fractura, espondilitis)</li>
+      <li>Musculatura paravertebral: contracturas, puntos gatillo</li>
+      <li>Articulaciones cigapofisarias (2 cm lateral a la línea media)</li>
+      <li>Pulso radial bilateral → comparar para Adson</li>
+    </ul>
+
+    <h3>Movilidad (valores normales)</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Movimiento</th><th>Rango normal</th></tr>
+        <tr><td>Flexión</td><td>45°</td></tr>
+        <tr><td>Extensión</td><td>45°</td></tr>
+        <tr><td>Rotación</td><td>60–80° c/lado</td></tr>
+        <tr><td>Lateralización</td><td>45° c/lado</td></tr>
+      </table>
+    </div>
+
+    <div class="alert info">
+      <span class="alert-icon">💡</span>
+      <div><strong>Rigidez matutina cervical + dolor axial inflamatorio</strong> → pensar en espondilitis anquilosante o polimialgia reumática.</div>
+    </div>
+
+    <h3>Maniobras cervicales</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Spurling <span class="badge-maniobra b-red">Compresión radicular</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Examinador comprime la cabeza hacia abajo mientras la inclina hacia el lado <strong>doloroso</strong></p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Aparece <strong>dolor irradiado o parestesias</strong> en el miembro superior ipsilateral</p></div>
+        <div class="campo"><label>Pensar en</label><p>Hernia discal cervical, osteofitos, foramen intervertebral estrecho</p></div>
+        <div class="campo"><label>Lógica</label><p>La inclinación + compresión estrecha el foramen → atrapa la raíz</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/aRe4NCfl1JI" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Valsalva <span class="badge-maniobra b-amber">Presión intratecal</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente inspira profundo y hace fuerza con glotis cerrada (como defecar)</p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Reproduce o <strong>aumenta el dolor</strong> cervical/radicular</p></div>
+        <div class="campo"><label>Pensar en</label><p>Lesión intrarraquídea o compresión medular</p></div>
+        <div class="campo"><label>Lógica</label><p>Aumenta presión intratecal → si hay lesión, la presión la agrava</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/SJoddpN6i8Q" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Naffziger-Jones <span class="badge-maniobra b-amber">Presión intratecal</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Compresión bilateral de las <strong>venas yugulares</strong> por 10–30 segundos</p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Reproduce dolor radicular cervical</p></div>
+        <div class="campo"><label>Lógica</label><p>Bloquea retorno venoso yugular → aumenta presión intracraneal/intratecal → agrava compresión</p></div>
+        <div class="campo"><label>Diferencia con Valsalva</label><p>Misma lógica, vía venosa en vez de maniobra muscular</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/kCYPjIohPqs" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Adson <span class="badge-maniobra b-purple">Desfiladero torácico</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Abducción + extensión + rotación externa del brazo; paciente inspira y gira la cabeza hacia ese lado</p></div>
+        <div class="campo"><label>Positiva cuando</label><p><strong>Desaparece el pulso radial</strong> o aparecen parestesias en el miembro superior</p></div>
+        <div class="campo"><label>Pensar en</label><p>Síndrome del desfiladero torácico (compresión del plexo braquial o arteria subclavia)</p></div>
+        <div class="campo"><label>Lógica</label><p>La maniobra tensa el espacio entre clavícula y 1.ª costilla → comprime estructuras neurovasculares</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/MBJHQ-f0vUw" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- PLEXO BRAQUIAL -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="plexo">
+    <h2>Plexo braquial y dermatomas <span class="tag">Neuroanatomía</span></h2>
+
+    <div class="alert info">
+      <span class="alert-icon">💡</span>
+      <div><strong>Origen:</strong> Raíces C5, C6, C7, C8, T1. Trayecto: entre escalenos → axila → miembro superior. Organización: Raíces → Troncos → Divisiones → Fascículos → Nervios terminales.</div>
+    </div>
+
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Raíz</th><th>Motor principal</th><th>Reflejo</th><th>Sensibilidad</th></tr>
+        <tr><td><strong>C5</strong></td><td>Deltoides, bíceps</td><td>Bicipital</td><td>Hombro lateral, brazo lateral</td></tr>
+        <tr><td><strong>C6</strong></td><td>Bíceps, extensores de muñeca</td><td>Estilorradial</td><td>Pulgar e índice</td></tr>
+        <tr><td><strong>C7</strong></td><td>Tríceps, extensores de dedos</td><td>Tricipital</td><td>Dedo medio</td></tr>
+        <tr><td><strong>C8</strong></td><td>Flexores de dedos, interóseos</td><td>Cubitopronador</td><td>Meñique y anular</td></tr>
+        <tr><td><strong>T1</strong></td><td>Interóseos</td><td>Sin reflejo propio</td><td>Cara interna antebrazo</td></tr>
+      </table>
+    </div>
+
+  
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- COLUMNA DORSOLUMBAR -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="dorsolumbar">
+    <h2>Columna dorsolumbar <span class="tag">Región</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Paciente de pie, descalzo, en posición neutra</li>
+      <li>Alineamiento vertebral, asimetría de hombros/escápulas</li>
+      <li>Curvaturas sagitales: lordosis cervical, cifosis dorsal, lordosis lumbar</li>
+      <li>Alteraciones cutáneas: hipertricosis, lipomas, manchas café con leche (disrafismo)</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Apófisis espinosas: dolor localizado → fractura, espondilitis</li>
+      <li>Escalones palpables → espondilolistesis</li>
+      <li>Contractura paravertebral bilateral → lumbago muscular</li>
+      <li>Articulaciones sacroilíacas: dolor → sacroilitis (espondilitis, AR)</li>
+      <li>Puño-percusión en fosas lumbares: diferencia dolor renal de muscular</li>
+    </ul>
+
+    <h3>Deformidades principales</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Deformidad</th><th>Descripción</th><th>Causas típicas</th></tr>
+        <tr><td><strong>Escoliosis</strong></td><td>Desviación lateral</td><td>Idiopática, postural, neuromuscular</td></tr>
+        <tr><td><strong>Cifosis</strong></td><td>Curvatura posterior aumentada</td><td>Osteoporosis, espondilitis anquilosante, Scheuermann</td></tr>
+        <tr><td><strong>Lordosis</strong></td><td>Curvatura anterior lumbar aumentada</td><td>Normal en mujeres, caderas en flexión</td></tr>
+      </table>
+    </div>
+
+    <h3>Maniobras de la columna dorsolumbar</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Adams <span class="badge-maniobra b-teal">Escoliosis</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label>
+          <ol class="steps" style="margin-top:.5rem">
+            <li>Paciente de pie, pies juntos, rodillas extendidas</li>
+            <li>Flexiona el tronco hacia adelante, brazos colgando libremente</li>
+            <li>Examinador observa desde atrás y desde el frente</li>
+          </ol>
+        </div>
+        <div class="campo"><label>Interpretación</label>
+          <div class="pos-neg" style="margin-top:.5rem">
+            <div class="pos"><label>Giba persiste</label>Escoliosis <strong>estructural</strong> (rotación vertebral fija)</div>
+            <div class="neg"><label>Giba desaparece al sentar</label>Escoliosis <strong>funcional/postural</strong></div>
+          </div>
+        </div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/pQRKakDXJMw" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de la Plomada (Bunnell) <span class="badge-maniobra b-teal">Alineación global</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Hilo con peso colgando desde la apófisis espinosa de <strong>C7</strong>. Se observa si el hilo coincide con la línea media (pliegue glúteo y talones).</p></div>
+        <div class="campo"><label>Detecta</label><p>Cifosis, hiperlordosis, escoliosis. Evalúa alineación en plano sagital y frontal.</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/H_Z3Qv453SY" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Schober <span class="badge-maniobra b-amber">Movilidad lumbar</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label>
+          <ol class="steps" style="margin-top:.5rem">
+            <li>Marca en apófisis espinosa de L5</li>
+            <li>Segunda marca 10 cm arriba</li>
+            <li>Paciente flexiona al máximo</li>
+            <li>Se remide la distancia</li>
+          </ol>
+        </div>
+        <div class="campo"><label>Interpretación</label>
+          <div class="pos-neg" style="margin-top:.5rem">
+            <div class="pos"><label>Aumento &gt; 3 cm</label><strong>Normal</strong></div>
+            <div class="neg"><label>Aumento &lt; 3 cm</label>Limitación lumbar → <strong>espondilitis anquilosante</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="logica"><strong>Utilidad clínica:</strong> La prueba de Schober es más útil para el <strong>seguimiento del paciente espondilítico</strong> que para su diagnóstico. Se efectúa una marca sobre L5 y otra 10 cm más arriba. Se le pide al paciente que realice una flexión anterior completa y en esa posición se mide la distancia entre las marcas. La diferencia normal debe ser mayor de 3 cm.</div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/q8LdYUxjwPo" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Lasègue <span class="badge-maniobra b-red">Radiculopatía</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito dorsal, pierna en extensión. Se eleva lentamente la pierna.</p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Dolor o parestesias <strong>antes de 70°</strong> de elevación, con irradiación al miembro inferior</p></div>
+        <div class="campo"><label>Pensar en</label><p>Hernia de disco L4-L5 o L5-S1, radiculopatía lumbosacra</p></div>
+        <div class="campo"><label>Lógica</label><p>Elevar la pierna tensa el nervio ciático → si hay compresión radicular, reproduce el dolor</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/HQca1MWdVb8" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Bragard <span class="badge-maniobra b-red">Confirma radiculitis</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Tras Lasègue positivo: bajar la pierna hasta que desaparece el dolor → realizar <strong>dorsiflexión del pie</strong></p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Reaparece el dolor con la dorsiflexión</p></div>
+        <div class="campo"><label>Pensar en</label><p>Radiculitis confirmada (no dolor muscular)</p></div>
+        <div class="campo"><label>Lógica</label><p>La dorsiflexión tensa el ciático sin mover la cadera → si duele, el origen es neural</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/kfAiu4lFqpA" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Neri <span class="badge-maniobra b-amber">Raíz lumbar</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente <strong>sentado</strong> con piernas colgando. Se flexiona la cabeza hacia adelante.</p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Dolor radicular en miembro inferior</p></div>
+        <div class="campo"><label>Lógica</label><p>La flexión cervical tensa la duramadre de arriba a abajo → irrita la raíz comprimida lumbar</p></div>
+        <div class="campo"><label>Diferencia con Lasègue</label><p>Se realiza con el paciente sentado, sin elevar la pierna</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/XG7-mNLUEQM" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Goldthwaite <span class="badge-maniobra b-blue">Localización</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Como Lasègue pero con una mano palpando la región lumbar</p></div>
+        <div class="campo"><label>Positiva cuando</label><p>Dolor lumbar cuando la columna <strong>comienza</strong> a moverse → compromiso lumbar (no sacroilíaco)</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/rpemQl7qr0I" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- HOMBRO -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="hombro">
+    <h2>Hombro <span class="tag">Miembro superior</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Asimetría de hombros, atrofia del deltoides o supraespinoso</li>
+      <li>Posición del brazo: abducción + rotación externa → luxación anterior</li>
+      <li>Deformidad en "charretera" → luxación glenohumeral</li>
+      <li>Escápula alada → lesión del nervio torácico largo (serrato anterior)</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Secuencia: esternoclavicular → clavícula → acromioclavicular → corredera bicipital → troquíter → troquín</li>
+      <li>Dolor en corredera bicipital → tendinitis del bíceps</li>
+      <li>Dolor en troquíter → tendinitis del supraespinoso</li>
+      <li>Calor + tumefacción → artritis o bursitis subacromial</li>
+    </ul>
+
+    <h3>Movilidad</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Hallazgo</th><th>Interpretación</th></tr>
+        <tr><td>Activa limitada, pasiva conservada</td><td>Lesión muscular o tendinosa</td></tr>
+        <tr><td>Ambas limitadas en todos los planos</td><td>Artritis, capsulitis adhesiva ("hombro congelado")</td></tr>
+      </table>
+    </div>
+
+    <h3>Manguito rotador</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Músculo</th><th>Función</th><th>Maniobra específica</th></tr>
+        <tr><td><strong>Supraespinoso</strong></td><td>Inicia abducción (0–15°)</td><td>Test de Jobe, Arco doloroso</td></tr>
+        <tr><td><strong>Infraespinoso</strong></td><td>Rotación externa</td><td>Test de Patte</td></tr>
+        <tr><td><strong>Redondo menor</strong></td><td>Rotación externa</td><td>Test de Patte</td></tr>
+        <tr><td><strong>Subescapular</strong></td><td>Rotación interna</td><td>Test de Gerber (lift-off)</td></tr>
+      </table>
+    </div>
+
+    <h3>Maniobras del hombro</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Jobe <span class="badge-maniobra b-red">Supraespinoso</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label>
+          <ol class="steps" style="margin-top:.5rem">
+            <li>Hombros en abducción de 90°</li>
+            <li>Rotación interna + flexión horizontal de 30° (pulgares al suelo)</li>
+            <li>Examinador aplica fuerza descendente</li>
+          </ol>
+        </div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor o incapacidad para mantener la posición</p></div>
+        <div class="campo"><label>Pensar en</label><p>Tendinitis o rotura del supraespinoso</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/gbnF6WGPnGU" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Patte <span class="badge-maniobra b-red">Infraespinoso / Redondo menor</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Brazo en abducción 90°, codo a 90°. Paciente realiza rotación externa contra resistencia.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en región posterolateral del acromion o incapacidad de realizar la fuerza</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/6eGUH1uIJC4" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Gerber (Lift-off) <span class="badge-maniobra b-red">Subescapular</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente de espaldas. Brazo llevado tras la espalda (rotación interna). Se pide despegar la mano de la espalda hacia atrás.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Incapacidad de despegar la mano o dolor en el troquín (inserción del subescapular)</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/r1sq6JEVrXs" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Hawkins-Kennedy <span class="badge-maniobra b-amber">Pinzamiento subacromial</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Flexión anterior del hombro a 90°, codo a 30°. Examinador realiza rotación interna forzada.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en la cara anterior del hombro</p></div>
+        <div class="campo"><label>Lógica</label><p>La rotación interna empuja el supraespinoso bajo el ligamento coracoacromial → pinzamiento</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/A2gN03EJaRQ" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Neer <span class="badge-maniobra b-amber">Pinzamiento subacromial</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Examinador estabiliza la escápula. Rotación interna del brazo seguida de elevación máxima.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Sensación de pellizco o dolor al terminar la elevación</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/Gg_NyOG3AGw" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Yocum <span class="badge-maniobra b-amber">Pinzamiento subacromial</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Mano del lado lesionado sobre el hombro sano. Paciente eleva activamente el codo (o contra resistencia).</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor o sensación de pellizco en el hombro durante la elevación</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/rHdm4GetcYM" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba del Arco Doloroso <span class="badge-maniobra b-amber">Diagnóstico diferencial</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente abduce lentamente el brazo de 0° a 180°</p></div>
+        <div class="campo"><label>Interpretación</label>
+          <ul>
+            <li>Dolor <strong>70°–100°</strong> → Tendinitis del supraespinoso</li>
+            <li>Dolor <strong>persistente &gt;90°</strong> → Artrosis acromioclavicular</li>
+          </ul>
+        </div>
+      </div>
+      <div class="logica"><strong>Lógica:</strong> El espacio subacromial se estrecha al máximo entre 70–100° — el tendón choca con el acromion en ese rango específico.</div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Speed <span class="badge-maniobra b-blue">Tendinitis bicipital</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Rotación externa del hombro. Examinador localiza corredera bicipital. Paciente flexiona hombro y codo con mano abierta contra resistencia.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en el recorrido del surco bicipital o cara anterior del hombro</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/1RWKbW_dVGc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Test de Yergason <span class="badge-maniobra b-blue">Tendinitis bicipital</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Codo flexionado 90°, antebrazo en pronación. Paciente supina contra resistencia.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Resalto o dolor en la corredera bicipital</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/0a6b0kfCH4U" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba del Brazo Caído <span class="badge-maniobra b-red">Rotura del manguito</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente mantiene el brazo abducido a 90° y debe bajarlo lentamente</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>El brazo cae de forma <strong>brusca e incontrolada</strong></p></div>
+        <div class="campo"><label>Pensar en</label><p>Desgarro del supraespinoso (rotura total del manguito rotador)</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Kocher <span class="badge-maniobra b-purple">Reducción luxación anterior</span></div>
+      <p style="margin: .5rem 0; font-size: 14px; color: var(--text2);">Cuatro pasos secuenciales para reducir la luxación glenohumeral anterior:</p>
+      <ol class="steps">
+        <li><strong>Tracción</strong> — tracción axial del brazo en abducción</li>
+        <li><strong>Rotación externa</strong> — rotar lentamente hacia afuera</li>
+        <li><strong>Aducción</strong> — llevar el codo hacia la línea media</li>
+        <li><strong>Rotación interna</strong> — llevar la mano al hombro opuesto</li>
+      </ol>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/YR9gE-LYZDM" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+      <div class="alert warn" style="margin-top:.75rem">
+        <span class="alert-icon">⚠️</span>
+        <div>Siempre evaluar el <strong>nervio axilar</strong> antes y después de la reducción: sensibilidad en parche lateral del hombro y función del deltoides.</div>
+      </div>
+    </div>
+
+    <h3>Patologías clave del hombro</h3>
+    <div class="card">
+      <h4>Capsulitis adhesiva ("Hombro congelado")</h4>
+      <p><strong>Presentación:</strong> Dolor difuso + rigidez progresiva — tanto activa como pasiva limitadas en todos los planos. Evolución en 3 fases: dolor (3–9 meses) → rigidez → recuperación.</p>
+      <p><strong>Población clásica:</strong> Diabéticos, postinmovilización, mujeres 40–60 años.</p>
+      <p><strong>Correlación clínica:</strong> Si la movilidad activa Y pasiva están limitadas simétricamente → siempre pensar en capsulitis.</p>
+    </div>
+    <div class="card">
+      <h4>Luxación glenohumeral</h4>
+      <p><strong>Tipo más frecuente:</strong> Anterior (95%). Mecanismo: abducción + rotación externa + extensión.</p>
+      <p><strong>Semiología:</strong> Brazo en abducción y rotación externa, vacío subglenoideo palpable, deformidad en charretera.</p>
+      <p><strong>Complicación vascular/nerviosa:</strong> Evaluar nervio axilar (sensitivo: parche lateral del hombro; motor: abducción del deltoides).</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- CODO -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="codo">
+    <h2>Codo <span class="tag">Miembro superior</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Ángulo de carga normal: valgo fisiológico 5–15°</li>
+      <li>Cúbito varo / cúbito valgo → secuela de fractura supracondílea en niños</li>
+      <li>Tumefacción posterior sobre el olécranon → bursitis olecraniana</li>
+      <li>Triángulo de Nélaton: línea entre epicóndilo, epitróclea y olécranon → equilátero en extensión, isósceles en flexión. Si se pierde → luxación de codo.</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Epicóndilo lateral: dolor puntual → epicondilitis</li>
+      <li>Epitróclea medial: dolor → epitrocleítis, o lesión del nervio cubital</li>
+      <li>Olécranon: fluctuación → bursitis</li>
+      <li>Cabeza del radio: crepitación en pronosupinación → artrosis</li>
+    </ul>
+
+    <h3>Movilidad</h3>
+    <ul>
+      <li>Flexoextensión: 0–150°</li>
+      <li>Pronosupinación: 90° en cada dirección</li>
+    </ul>
+
+    <h3>Maniobras del codo</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Cozen <span class="badge-maniobra b-red">Epicondilitis lateral</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Codo a 90°, antebrazo pronado. Paciente extiende la muñeca <strong>contra resistencia</strong></p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor súbito en el epicóndilo lateral</p></div>
+        <div class="campo"><label>Pensar en</label><p>Epicondilitis lateral ("codo de tenista")</p></div>
+        <div class="campo"><label>Lógica</label><p>Los extensores se originan en el epicóndilo → la contracción contra resistencia tracciona el tendón inflamado</p></div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/n_ft8CvjmtY" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra para Epitrocleítis <span class="badge-maniobra b-amber">Codo de golfista</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Codo a 90°, mano en supinación. Flexión del carpo <strong>contra resistencia</strong></p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en la epitróclea medial</p></div>
+        <div class="campo"><label>Pensar en</label><p>Epitrocleítis medial ("codo de golfista")</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/nr8Cpe70_w0" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <h3>Fracturas del antebrazo y codo</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Fractura</th><th>Descripción</th><th>Clave diagnóstica</th></tr>
+        <tr><td><strong>Fx Colles</strong></td><td>Radio distal con desplazamiento <strong>posterior</strong></td><td>Deformidad en "dorso de tenedor"</td></tr>
+        <tr><td><strong>Fx Smith</strong></td><td>Radio distal con desplazamiento <strong>anterior</strong></td><td>Inversa a Colles</td></tr>
+        <tr><td><strong>Fx Monteggia</strong></td><td>Fractura cúbito proximal + luxación radiocubital proximal</td><td>Fractura del cúbito + luxación de cabeza del radio</td></tr>
+        <tr><td><strong>Fx Galeazzi</strong></td><td>Fractura radio distal + luxación radiocubital distal</td><td>Inversa a Monteggia en localización</td></tr>
+        <tr><td><strong>Fx Essex-Lopresti</strong></td><td>Fractura cabeza del radio + rotura membrana interósea + luxación radiocubital distal</td><td>Lesión de todo el eje radiocubital</td></tr>
+      </table>
+    </div>
+
+
+
+    <h3>Contractura de Volkmann</h3>
+    <div class="alert danger">
+      <span class="alert-icon">🚨</span>
+      <div><strong>No es una maniobra — es una complicación del síndrome compartimental no tratado.</strong> Isquemia → necrosis → retracción fibrótica de flexores del antebrazo → flexión permanente de mano y dedos.</div>
+    </div>
+    <div class="card">
+      <h4>5 P's de isquemia (en orden de aparición)</h4>
+      <ol>
+        <li><strong>Pain (Dolor desproporcionado)</strong> — el signo más temprano y más importante</li>
+        <li><strong>Palidez</strong></li>
+        <li><strong>Parestesias</strong></li>
+        <li><strong>Parálisis</strong></li>
+        <li><strong>Ausencia de Pulso</strong> — signo tardío</li>
+      </ol>
+      <div class="alert warn" style="margin-top:1rem">
+        <span class="alert-icon">⚠️</span>
+        <div>El dolor desproporcionado al trauma es el signo de alarma más temprano del síndrome compartimental. No esperar a que aparezcan todos los demás signos.</div>
+      </div>
+    </div>
+
+    <h3>Lesiones neurológicas periféricas — Presentación clínica</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Nervio</th><th>Deformidad característica</th><th>Déficit</th></tr>
+        <tr><td><strong>Nervio mediano</strong></td><td>Mano del predicador (no puede flexionar índice y medio)</td><td>Tinel y Phalen positivos en túnel carpiano</td></tr>
+        <tr><td><strong>Nervio radial</strong></td><td>Mano caída (wrist drop)</td><td>No puede extender muñeca ni dedos</td></tr>
+        <tr><td><strong>Nervio cubital</strong></td><td>Mano en garra (4.° y 5.° dedos)</td><td>Atrofia de interóseos, pérdida abducción meñique</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- MUÑECA -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="muneca">
+    <h2>Muñeca y mano <span class="tag">Miembro superior</span></h2>
+
+    <h3>Inspección</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Deformidad</th><th>Patología</th></tr>
+        <tr><td>Dedos en cuello de cisne</td><td>Artritis reumatoide</td></tr>
+        <tr><td>Deformidad en boutonnière</td><td>Artritis reumatoide</td></tr>
+        <tr><td>Desviación cubital de dedos</td><td>AR avanzada</td></tr>
+        <tr><td>Tofos en articulaciones</td><td>Gota</td></tr>
+        <tr><td>Atrofia de la eminencia tenar</td><td>Síndrome del túnel carpiano (avanzado)</td></tr>
+        <tr><td>Tumefacción fusiforme de IFP</td><td>AR (nódulos de Bouchard)</td></tr>
+        <tr><td>Nódulos de Heberden</td><td>Artrosis (en IFD)</td></tr>
+      </table>
+    </div>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Cada articulación MCF, IFP, IFD buscando tumefacción y calor</li>
+      <li>Dolor en tabaquera anatómica → <strong>fractura de escafoides</strong> (urgencia — riesgo de necrosis avascular)</li>
+      <li>Dolor en estiloides radial → De Quervain</li>
+    </ul>
+
+    <div class="alert danger">
+      <span class="alert-icon">🚨</span>
+      <div><strong>Dolor en tabaquera anatómica post-trauma = fractura de escafoides hasta no demostrar lo contrario.</strong> Puede ser radiológicamente oculta en las primeras 72 h. Requiere TC o RMN si la RX es normal.</div>
+    </div>
+
+    <h3>Maniobras de muñeca y mano</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Signo de Tinel <span class="badge-maniobra b-blue">Nervio mediano</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Percusión sobre el nervio mediano en la cara palmar de la muñeca (entre los pliegues palmar distal y proximal)</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Hormigueo o parestesias en <strong>pulgar, índice y dedo medio</strong></p></div>
+        <div class="campo"><label>Pensar en</label><p>Síndrome del túnel carpiano</p></div>
+        <div class="campo"><label>Lógica</label><p>La percusión sobre un nervio comprimido genera descarga eléctrica distal</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/F8gPG8SeBJw" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Phalen <span class="badge-maniobra b-blue">Nervio mediano</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente flexiona ambas muñecas al máximo y junta los dorsos de las manos durante <strong>1–2 minutos</strong></p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Hormigueo o dolor en distribución del nervio mediano (pulgar–índice–medio)</p></div>
+        <div class="campo"><label>Lógica</label><p>La flexión máxima reduce el espacio del túnel carpiano → comprime el nervio mediano</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/CRax7aabUfc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Finkelstein <span class="badge-maniobra b-coral">De Quervain</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente cierra el puño con el <strong>pulgar dentro</strong> y se desvía la muñeca hacia el cúbito (desviación cubital)</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor agudo en la apófisis estiloides radial</p></div>
+        <div class="campo"><label>Pensar en</label><p>Tenosinovitis de De Quervain (abductor largo y extensor corto del pulgar)</p></div>
+        <div class="campo"><label>Población clásica</label><p>Madres con lactantes, costureras, trabajos repetitivos con el pulgar</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- CADERA -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="cadera">
+    <h2>Cadera <span class="tag">Miembro inferior</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Posición del miembro: flexión + aducción + rotación interna → luxación posterior de cadera</li>
+      <li>Acortamiento del miembro inferior + rotación externa → fractura del fémur proximal</li>
+      <li>Marcha claudicante → coxartrosis, necrosis avascular</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Trocánter mayor: dolor → bursitis trocantérea</li>
+      <li>Triángulo de Scarpa (ingle): dolor → artritis coxofemoral, fractura de cadera</li>
+      <li>Articulaciones sacroilíacas: percusión/presión directa → sacroilitis</li>
+    </ul>
+
+    <h3>Movilidad</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Hallazgo</th><th>Significado</th></tr>
+        <tr><td>Rotación interna disminuida</td><td>Signo más temprano de coxartrosis</td></tr>
+        <tr><td>Flexión y abducción dolorosa</td><td>Coxartrosis o bursitis trocantérea</td></tr>
+      </table>
+    </div>
+
+    <h3>Maniobras de la cadera</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Trendelenburg <span class="badge-maniobra b-amber">Glúteos</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente se apoya sobre <strong>una sola pierna</strong> (la que se evalúa)</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>La pelvis del lado <strong>opuesto cae</strong> → debilidad del glúteo medio o luxación de cadera</p></div>
+        <div class="campo"><label>Pensar en</label><p>Debilidad del glúteo medio/menor, luxación congénita de cadera, parálisis de nervio glúteo superior</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/eSADO6mPLqs" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Thomas <span class="badge-maniobra b-amber">Contractura en flexión</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito dorsal. Se flexiona una cadera al máximo hasta el pecho, aplanando la lordosis lumbar.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>La pierna opuesta se <strong>eleva espontáneamente</strong> de la camilla</p></div>
+        <div class="campo"><label>Pensar en</label><p>Contractura en flexión de la cadera contralateral (psoas corto, coxartrosis)</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/72g66eJzRKs" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Patrick (FABERE) <span class="badge-maniobra b-blue">Cadera / Sacroilíaca</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Tobillo del lado a examinar sobre la rodilla opuesta (posición en "4"). Examinador estabiliza la cresta ilíaca opuesta y aplica presión suave sobre la rodilla flexionada.</p></div>
+        <div class="campo"><label>Positivo cuando</label>
+          <ul>
+            <li>Dolor en la <strong>cadera</strong> → artritis coxofemoral</li>
+            <li>Dolor en la región <strong>sacroilíaca</strong> → sacroileítis</li>
+          </ul>
+        </div>
+      </div>
+      <div class="logica"><strong>FABERE:</strong> Flexión, Abducción, Rotación Externa — describe la posición del test.</div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/4JNulp7ZX5Y" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Maniobra de Ericsen <span class="badge-maniobra b-red">Pelvis / Sacroilíaca</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito supino. Examinador aplica compresión forzada hacia abajo y al centro sobre las crestas ilíacas.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor intenso en el anillo pélvico o región sacroilíaca</p></div>
+        <div class="campo"><label>Pensar en</label><p>Fracturas inestables de la pelvis, patología sacroilíaca</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/QqRCGIsnpJU" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Signo del Psoas <span class="badge-maniobra b-purple">Patología retroperitoneal</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito lateral izquierdo. Extensión pasiva de la pierna derecha (hiperextensión de cadera).</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en FID durante la hiperextensión</p></div>
+        <div class="campo"><label>Pensar en</label><p>Contractura del psoas ilíaco, inflamación de la articulación sacroilíaca, patología retroperitoneal que irrita el músculo psoas</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/fJKX5NdkZeE" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Signo del Obturador <span class="badge-maniobra b-purple">Patología pélvica</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito supino. Cadera y rodilla a 90°. Rotación interna forzada de la cadera.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor en hipogastrio o FID durante la rotación interna</p></div>
+        <div class="campo"><label>Pensar en</label><p>Irritación del músculo obturador interno por patología pélvica, artritis coxofemoral, bursitis del obturador</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/WjYIEGfqW14" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Mingazzini <span class="badge-maniobra b-teal">Paresia neurológica</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito supino. Ambas piernas con cadera y rodillas a 90°. Mantener posición con ojos cerrados.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Descenso lento e involuntario de una o ambas piernas, temblores</p></div>
+        <div class="campo"><label>Pensar en</label><p>Paresia o lesión de la vía piramidal (1.ª neurona motora)</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/jznIz-Qp6Oc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- RODILLA -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="rodilla">
+    <h2>Rodilla <span class="tag">Miembro inferior</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Alineamiento: genu varo / genu valgo</li>
+      <li>Atrofia del cuádriceps (desuso por dolor o inmovilización)</li>
+      <li>Tumefacción: difusa → derrame articular; localizada → bursitis</li>
+    </ul>
+
+    <h3>Palpación</h3>
+    <ul>
+      <li>Interlíneas articulares medial y lateral: dolor → lesión meniscal o ligamentaria</li>
+      <li>Ligamentos colaterales: dolor puntual a la palpación</li>
+      <li>Tendón rotuliano y tuberosidad tibial: enfermedad de Osgood-Schlatter en adolescentes</li>
+    </ul>
+
+    <h3>Maniobras de la rodilla</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Lachman <span class="badge-maniobra b-red">LCA — más sensible y específica</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label>
+          <ol class="steps" style="margin-top:.5rem">
+            <li>Rodilla en flexión de 20–30°</li>
+            <li>Mano proximal fija el fémur distal</li>
+            <li>Mano distal tracciona la tibia hacia adelante</li>
+          </ol>
+        </div>
+        <div class="campo"><label>Interpretación</label>
+          <div class="pos-neg" style="margin-top:.5rem">
+            <div class="pos"><label>Normal</label>Movimiento mínimo con <strong>tope firme</strong> → LCA intacto</div>
+            <div class="neg"><label>Positivo</label>Desplazamiento anterior <strong>sin tope firme</strong> → rotura del LCA</div>
+          </div>
+        </div>
+      </div>
+      <div class="logica"><strong>¿Por qué 20–30° y no 90°?</strong> A mayor flexión, el tono de los isquiotibiales puede enmascarar la inestabilidad. A 20–30° se aisla mejor la función del LCA.</div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/9HaYLOlbz3o" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba del Cajón Anterior y Posterior <span class="badge-maniobra b-red">Ligamentos cruzados</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Rodilla a 80–90°. Examinador se sienta sobre el pie. Manos en tibia proximal, pulgares en tuberosidad tibial. Tira (cajón anterior) o empuja (cajón posterior).</p></div>
+        <div class="campo"><label>Interpretación</label>
+          <ul>
+            <li>Desplazamiento anterior &gt;1.5 cm → <strong>rotura del LCA</strong></li>
+            <li>Desplazamiento posterior ≥1 cm → <strong>rotura del LCP</strong></li>
+          </ul>
+        </div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/Htu6VoesL4s" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba del Bostezo Articular <span class="badge-maniobra b-amber">Ligamentos colaterales</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label>
+          <ul>
+            <li><strong>Bostezo interno</strong> (LCM): una mano en cara externa del muslo, otra empuja la pierna hacia afuera (valgo forzado)</li>
+            <li><strong>Bostezo externo</strong> (LCL): mano en cara interna, empuja hacia adentro (varo forzado)</li>
+          </ul>
+        </div>
+        <div class="campo"><label>Positivo cuando</label><p>La interlínea articular se abre anormalmente → rotura del ligamento correspondiente</p></div>
+      </div>
+      <div class="alert info" style="margin-top:.75rem">
+        <span class="alert-icon">💡</span>
+        <div>Si el bostezo interno es amplio, sospechar también lesión del LCA (la "tríada terrible": LCM + LCA + menisco medial).</div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/YuHPa1lStME" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de McMurray <span class="badge-maniobra b-green">Menisco medial</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito dorsal. Rodilla flexionada al máximo. Presión en valgo + rotación externa de la pierna mientras se extiende lentamente la rodilla.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Chasquido doloroso palpable o audible → desgarro del <strong>menisco medial</strong></p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/qXJtVKgdFxo" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Apley (Compresión) <span class="badge-maniobra b-green">Meniscos</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito ventral, rodilla a 90°. Examinador presiona el talón hacia abajo (comprime meniscos) y rota la tibia.</p></div>
+        <div class="campo"><label>Interpretación</label>
+          <ul>
+            <li>Dolor en rotación externa → menisco <strong>medial</strong></li>
+            <li>Dolor en rotación interna → menisco <strong>lateral</strong></li>
+          </ul>
+        </div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/GoAXrxrxwSY" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba del Choque Rotuliano <span class="badge-maniobra b-teal">Derrame articular</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Rodilla extendida. Una mano presiona el fondo de saco suprarrotuliano, la otra empuja la rótula hacia el fémur.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>La rótula "rebota" o se siente un clic → derrame articular</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/gDv7_P_UJLc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Signo del Témpano de Hielo <span class="badge-maniobra b-teal">Derrame moderado-grave</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Presión sostenida sobre la rótula hacia el fémur y se suelta.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>La rótula se hunde y luego vuelve a flotar lentamente (como un témpano de hielo)</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/twfXBye-_iQ" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Oleada (Bulge test) <span class="badge-maniobra b-teal">Derrame leve-moderado</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Deslizar la mano por el lado medial (distal a proximal) para vaciar el líquido. Luego deslizar por el lado lateral (proximal a distal).</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Oleada o abultamiento de líquido que aparece en la cara medial y distal</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/vlAsx8uhhkc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Signo del Cepillado Rotuliano <span class="badge-maniobra b-amber">Condromalacia rotuliana</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Rodilla extendida y relajada. Examinador desliza la rótula proximal-distal y medial-lateral contra los cóndilos femorales.</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor retropatelar + crepitación o roce áspero durante el deslizamiento</p></div>
+        <div class="campo"><label>Pensar en</label><p>Condromalacia rotuliana, artrosis femoropatelar</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/p9zYTkL8aKM" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <h3>Orientación diagnóstica integrada</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Hallazgos combinados</th><th>Diagnóstico probable</th></tr>
+        <tr><td>Derrame + bostezo interno + cajón anterior</td><td>Rotura LCM + LCA ("tríada terrible")</td></tr>
+        <tr><td>Dolor lineal interlínea + chasquido + bloqueo</td><td>Lesión meniscal</td></tr>
+        <tr><td>Derrame sin bloqueo + fiebre</td><td>Artritis séptica o inflamatoria</td></tr>
+        <tr><td>Crepitación + dolor al bajar escaleras</td><td>Condromalacia / artrosis femoropatelar</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- TOBILLO -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="tobillo">
+    <h2>Tobillo y pie <span class="tag">Miembro inferior</span></h2>
+
+    <h3>Inspección</h3>
+    <ul>
+      <li>Edema periarticular: lateralizado → ligamentos laterales; medializado → deltoides</li>
+      <li>Equimosis: aparece 24–48 h post-trauma, orienta la zona de lesión</li>
+      <li>Pie plano, pie cavo, hallux valgus</li>
+    </ul>
+
+    <h3>Maniobras del tobillo</h3>
+
+    <div class="maniobra">
+      <div class="titulo">Prueba de Thompson <span class="badge-maniobra b-red">Tendón de Aquiles</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Paciente en decúbito prono, pies colgando. Examinador comprime los <strong>gemelos (gastrocnemios)</strong>.</p></div>
+        <div class="campo"><label>Interpretación</label>
+          <div class="pos-neg" style="margin-top:.5rem">
+            <div class="pos"><label>Normal</label>El pie realiza <strong>flexión plantar</strong></div>
+            <div class="neg"><label>Positivo</label>Ausencia de movimiento del pie → <strong>rotura total del tendón de Aquiles</strong></div>
+          </div>
+        </div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/ljoksFJ1JJk" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Cajón Anterior del Tobillo <span class="badge-maniobra b-amber">Ligamento PA anterior</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Se fija la pierna distal y se aplica un desplazamiento <strong>anterior</strong> del talón</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Desplazamiento anterior excesivo o tope blando → lesión del ligamento peroneo-astragalino anterior</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/BSMroSO2IDU" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Inversión Forzada <span class="badge-maniobra b-amber">Ligamentos laterales</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Se lleva el talón a <strong>inversión forzada</strong> (planta del pie hacia adentro)</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor o laxitud excesiva en el lado lateral del tobillo</p></div>
+        <div class="campo"><label>Ligamentos evaluados</label><p>Peroneo-astragalino anterior y calcáneo-peroneo</p></div>
+      </div>
+<div style="margin:.75rem 0;border-radius:8px;overflow:hidden;background:#000;aspect-ratio:16/9;"><iframe width="100%" height="100%" src="https://www.youtube.com/embed/aHwxKuUdZHc" frameborder="0" allowfullscreen style="display:block;"></iframe></div>
+    </div>
+
+    <div class="maniobra">
+      <div class="titulo">Eversión Forzada <span class="badge-maniobra b-blue">Ligamento deltoideo</span></div>
+      <div class="grid-2">
+        <div class="campo"><label>Técnica</label><p>Se lleva el talón a <strong>eversión forzada</strong> (planta del pie hacia afuera)</p></div>
+        <div class="campo"><label>Positivo cuando</label><p>Dolor o laxitud en el lado medial del tobillo → lesión del ligamento deltoideo</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- INFECCIONES ARTICULARES -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="infecciones">
+    <h2>Infecciones articulares <span class="tag">Patología</span></h2>
+
+    <div class="alert danger">
+      <span class="alert-icon">🚨</span>
+      <div><strong>La artritis séptica es una emergencia médica.</strong> Puede destruir el cartílago articular en horas a días. La bacteria más frecuente es Staphylococcus aureus.</div>
+    </div>
+
+    <h3>Vías de llegada de los microorganismos</h3>
+    <ul>
+      <li><strong>Hematógena</strong> — la más frecuente. Bacteria circula en sangre y llega a la articulación.</li>
+      <li><strong>Contigüidad</strong> — desde una celulitis, herida o osteomielitis vecina.</li>
+      <li><strong>Inoculación directa</strong> — cirugías, punciones articulares, mordeduras.</li>
+    </ul>
+    <p>La membrana sinovial es muy vascularizada y carece de membrana basal → las bacterias entran con facilidad.</p>
+
+    <h3>Artritis séptica</h3>
+    <div class="card">
+      <h4>Presentación clínica</h4>
+      <ul>
+        <li>Monoartritis aguda (una sola articulación, inicio rápido)</li>
+        <li>Dolor muy intenso, incluso en reposo</li>
+        <li>Calor, enrojecimiento, tumefacción marcada</li>
+        <li>Imposibilidad para mover la articulación — incluso pasivamente</li>
+        <li>Posición antálgica: ligera flexión para reducir el dolor</li>
+        <li>Fiebre (puede estar ausente en ancianos e inmunosuprimidos)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Diagnóstico — Artrocentesis (estudio más importante)</h4>
+      <div class="tabla-wrapper">
+        <table>
+          <tr><th>Característica del líquido</th><th>Artritis séptica</th><th>Normal</th></tr>
+          <tr><td>Leucocitos</td><td><strong>50.000–150.000/mm³</strong></td><td>&lt;200/mm³</td></tr>
+          <tr><td>Predominio celular</td><td>Neutrófilos (&gt;75%)</td><td>Mononuclear</td></tr>
+          <tr><td>Gram</td><td>Puede ser positivo</td><td>Negativo</td></tr>
+          <tr><td>Cultivo</td><td>Gold standard</td><td>Negativo</td></tr>
+        </table>
+      </div>
+      <div class="alert warn" style="margin-top:.75rem">
+        <span class="alert-icon">⚠️</span>
+        <div>Un líquido con &lt;50.000 leucocitos <strong>NO descarta</strong> artritis séptica. Si hay cristales (gota/pseudogota), tampoco excluye la coexistencia de infección.</div>
+      </div>
+    </div>
+
+    <h3>Osteomielitis</h3>
+    <div class="card">
+      <h4>Presentación clínica</h4>
+      <ul>
+        <li>Dolor sordo, persistente, que va aumentando</li>
+        <li>Forma vertebral: dolor lumbar constante</li>
+        <li>Pocos signos externos (menos inflamación que artritis séptica)</li>
+        <li>Fiebre poco frecuente, especialmente en forma crónica</li>
+        <li><strong>Crónica:</strong> fístula que drena pus desde el hueso a la piel</li>
+        <li><strong>En diabéticos:</strong> "prueba sonda al hueso" positiva = alta sospecha</li>
+      </ul>
+    </div>
+
+    <h3>Bursitis séptica</h3>
+    <div class="card">
+      <h4>Diferencia clave con artritis séptica</h4>
+      <p>La movilidad articular casi no se afecta — solo duele en los extremos del movimiento. La artritis séptica compromete todos los arcos de movilidad.</p>
+      <p>Causa principal: S. aureus. Factor de riesgo: microtrauma repetitivo (apoyarse).</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- ESGUINCES -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="esguinces">
+    <h2>Esguinces <span class="tag">Patología</span></h2>
+
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Grado</th><th>Lesión</th><th>Clínica</th><th>Maniobras de estrés</th></tr>
+        <tr><td><strong>I — Leve</strong></td><td>Rotura microscópica (distensión)</td><td>Dolor leve, edema mínimo, sin inestabilidad</td><td>Negativas</td></tr>
+        <tr><td><strong>II — Moderado</strong></td><td>Desgarro parcial (50–99%)</td><td>Dolor moderado-intenso, equimosis, cierta inestabilidad</td><td>Bostezo positivo</td></tr>
+        <tr><td><strong>III — Grave</strong></td><td>Rotura completa</td><td>Dolor intenso, edema/equimosis severa, inestabilidad marcada, incapacidad funcional</td><td>Bostezo marcado</td></tr>
+      </table>
+    </div>
+
+    <h3>Esguinces más comunes</h3>
+    <div class="card-grid">
+      <div class="card"><h4>Tobillo</h4><p>Inversión forzada → ligamento peroneo-astragalino anterior. Muy común en deportistas.</p></div>
+      <div class="card"><h4>Rodilla (LCM)</h4><p>Valgo forzado por golpe lateral → bostezo medial positivo.</p></div>
+      <div class="card"><h4>Pulgar (LCU)</h4><p>"Pulgar del esquiador" — dolor en la base con inestabilidad.</p></div>
+      <div class="card"><h4>LCA</h4><p>Torsión, pivote o hiperextensión. Lachman y cajón anterior positivos.</p></div>
+    </div>
+
+    <h3>Tratamiento según grado</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Grado</th><th>Tratamiento</th></tr>
+        <tr><td>I</td><td>RICE 48–72 h, inmovilización mínima, rehabilitación temprana</td></tr>
+        <tr><td>II</td><td>RICE estricto, inmovilización 2–4 semanas, rehabilitación progresiva</td></tr>
+        <tr><td>III</td><td>Inmovilización completa; manejo conservador o quirúrgico según inestabilidad</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- LUXACIONES -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="luxaciones">
+    <h2>Luxaciones <span class="tag">Patología</span></h2>
+
+    <div class="alert danger">
+      <span class="alert-icon">🚨</span>
+      <div><strong>Las luxaciones son urgencias ortopédicas.</strong> Siempre evaluar el estado neurovascular antes y después de la reducción. La luxación es pérdida TOTAL de la congruencia articular; la subluxación es parcial.</div>
+    </div>
+
+    <h3>Hallazgos clínicos comunes a todas las luxaciones</h3>
+    <ul>
+      <li>Deformidad evidente</li>
+      <li>Impotencia funcional absoluta</li>
+      <li>Fijación elástica (resistencia al movimiento)</li>
+      <li>Vacío articular palpable</li>
+      <li>Evaluación neurovascular obligatoria</li>
+    </ul>
+
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Luxación</th><th>Frecuencia/Tipo</th><th>Mecanismo</th><th>Semiología clave</th><th>Complicación a evaluar</th></tr>
+        <tr><td><strong>Hombro</strong></td><td>Más frecuente. 95% anterior.</td><td>Abducción + rotación externa + extensión</td><td>Brazo en abducción, vacío subglenoideo, signo en "charretera"</td><td>Nervio axilar</td></tr>
+        <tr><td><strong>Codo</strong></td><td>2.ª más frecuente en adultos. Posterior.</td><td>Caída sobre mano extendida</td><td>Olécranon prominente, pérdida triángulo de Nélaton</td><td>Nervios mediano, cubital y radial</td></tr>
+        <tr><td><strong>Cadera</strong></td><td>Rara pero grave. 90% posterior.</td><td>Trauma de alta energía (tablero de auto)</td><td>Flexión + aducción + rotación interna + acortamiento</td><td>Necrosis avascular + nervio ciático</td></tr>
+        <tr><td><strong>Rótula</strong></td><td>Mujeres jóvenes. Lateral.</td><td>Displasia troclear o laxitud</td><td>Rótula desplazada lateralmente</td><td>Ligamento patelofemoral medial</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- FRACTURAS -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="fracturas">
+    <h2>Fracturas <span class="tag">Patología</span></h2>
+
+    <h3>Signos clínicos</h3>
+    <div class="card-grid">
+      <div class="card"><h4>Patognomónicos</h4><ul><li>Deformidad</li><li>Movilidad anormal</li><li>Crepitación</li></ul></div>
+      <div class="card"><h4>De sospecha</h4><ul><li>Dolor localizado</li><li>Impotencia funcional</li><li>Edema y equimosis</li></ul></div>
+    </div>
+
+    <div class="alert warn">
+      <span class="alert-icon">⚠️</span>
+      <div>Siempre evaluar <strong>pulsos, motricidad y sensibilidad</strong> distal a la fractura. Una fractura sin evaluación neurovascular es un examen incompleto.</div>
+    </div>
+
+    <h3>Clasificación de Gustilo-Anderson (fracturas expuestas)</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Grado</th><th>Descripción</th></tr>
+        <tr><td><strong>I</strong></td><td>Herida cutánea &lt;1 cm, contaminación mínima, fractura simple</td></tr>
+        <tr><td><strong>II</strong></td><td>Herida &gt;1 cm, contusión de partes blandas, sin pérdida muscular, contaminación moderada</td></tr>
+        <tr><td><strong>III-a</strong></td><td>Herida extensa, grave compromiso de partes blandas, pero conserva cobertura ósea</td></tr>
+        <tr><td><strong>III-b</strong></td><td>Pérdida de tejido, sin capacidad de cobertura del foco óseo</td></tr>
+        <tr><td><strong>III-c</strong></td><td>Igual a III-b + lesiones arteriales y nerviosas</td></tr>
+        <tr><td><strong>III-d</strong></td><td>Amputación traumática</td></tr>
+      </table>
+    </div>
+
+    <h3>Fracturas típicas por contexto clínico</h3>
+    <div class="tabla-wrapper">
+      <table>
+        <tr><th>Fractura</th><th>Población</th><th>Clínica característica</th></tr>
+        <tr><td>Radio distal (Colles)</td><td>Mujeres &gt;50 años</td><td>Deformidad en "dorso de tenedor"</td></tr>
+        <tr><td>Fémur proximal</td><td>Adultos mayores</td><td>Acortamiento + rotación externa</td></tr>
+        <tr><td>Húmero proximal</td><td>Mujeres mayores</td><td>Evaluar nervio axilar</td></tr>
+        <tr><td>Clavícula</td><td>Jóvenes</td><td>Deformidad en tercio medio</td></tr>
+        <tr><td>Columna vertebral</td><td>Ancianos con osteoporosis</td><td>Dolor + cifosis aguda</td></tr>
+        <tr><td>Tibia diáfisis</td><td>Trauma alta energía</td><td>Alto riesgo de fractura expuesta grado III</td></tr>
+        <tr><td>Cúbito-radio distal</td><td>Niños</td><td>Patrón de tallo verde</td></tr>
+        <tr><td>Metatarsianos por estrés</td><td>Deportistas</td><td>Dolor que aumenta con la carga, Rx inicial normal</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- AUTOINMUNES -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="autoinmunes">
+    <h2>Enfermedades autoinmunes <span class="tag">Patología sistémica</span></h2>
+
+    <div class="maniobra" style="border-left-color: var(--purple);">
+      <div class="titulo">Artritis Reumatoide (AR)</div>
+      <p style="margin-bottom:.75rem; color:var(--text2); font-size:14px">Sinovitis simétrica de articulaciones periféricas → erosión ósea y deformidades.</p>
+      <div class="grid-2">
+        <div class="campo"><label>Articulaciones afectadas</label><p>Manos, muñecas, pies, codos, hombros, rodilla, columna cervical. Simétrica.</p></div>
+        <div class="campo"><label>Hallazgo clave</label><p>Rigidez matutina &gt;1 hora. Deformidades: cuello de cisne, boutonnière, desviación cubital.</p></div>
+        <div class="campo"><label>Diagnóstico</label><p>FR y anti-CCP (75%). VSG/PCR elevadas. RX: erosiones y disminución espacio articular. Criterios ACR/EULAR ≥6 puntos.</p></div>
+        <div class="campo"><label>Manifestaciones extraarticulares</label><p>Nódulos reumatoides, ojo seco, pleuritis, pericarditis, síndrome de Felty.</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra" style="border-left-color: var(--coral);">
+      <div class="titulo">Lupus Eritematoso Sistémico (LES)</div>
+      <div class="grid-2">
+        <div class="campo"><label>Manifestaciones clave</label><p>Rash malar ("mariposa"), fotosensibilidad, úlceras orales, Raynaud, pleuritis, pericarditis, nefritis lúpica.</p></div>
+        <div class="campo"><label>Laboratorio</label><p>ANA 95–97%, anti-DNA, anti-Sm. Criterios SLICC ≥4.</p></div>
+        <div class="campo"><label>Seguimiento</label><p>↑ anti-DNA + ↓ C3/C4 → alta actividad. VSG alta con PCR normal → actividad inmunológica (no infección).</p></div>
+        <div class="campo"><label>Patrón articular</label><p>Aditivo y/o migratorio. Artritis no erosiva.</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra" style="border-left-color: var(--amber);">
+      <div class="titulo">Espondiloartritis</div>
+      <div class="grid-2">
+        <div class="campo"><label>Población</label><p>Hombres jóvenes 15–40 años. Asociación con HLA-B27.</p></div>
+        <div class="campo"><label>Hallazgos clave</label><p>Dolor axial inflamatorio (madrugada, mejora con ejercicio), sacroilitis, rigidez matutina cervical/lumbar.</p></div>
+        <div class="campo"><label>Diagnóstico</label><p>HLA-B27, VSG/PCR, sacroilitis en RX o RM. Schober &lt;3 cm, expansión torácica &lt;2.5 cm.</p></div>
+        <div class="campo"><label>Manifestaciones sistémicas</label><p>Uveítis, psoriasis, enfermedad inflamatoria intestinal.</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra" style="border-left-color: var(--teal);">
+      <div class="titulo">Síndrome de Sjögren</div>
+      <div class="grid-2">
+        <div class="campo"><label>Manifestaciones clave</label><p>Ojo seco (queratoconjuntivitis seca), xerostomía, dificultad para deglutir. Artralgias. Raynaud.</p></div>
+        <div class="campo"><label>Diagnóstico</label><p>Anti-Ro/SSA, Anti-La/SSB. Biopsia de glándula salival. Criterios ACR/EULAR ≥4 puntos.</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra" style="border-left-color: var(--green);">
+      <div class="titulo">Esclerodermia (Esclerosis sistémica)</div>
+      <div class="grid-2">
+        <div class="campo"><label>Formas</label><p>Limitada (CREST: calcinosis, Raynaud, esófago, esclerodactilia, telangiectasias) y Difusa.</p></div>
+        <div class="campo"><label>Manifestaciones</label><p>Piel engrosada, esclerodactilia, úlceras digitales, reflujo, fibrosis pulmonar (principal causa de muerte), hipertensión pulmonar.</p></div>
+        <div class="campo"><label>Diagnóstico</label><p>FAN (+), anti-Scl-70 (difusa), anticentrómero (CREST). Capilaroscopia.</p></div>
+      </div>
+    </div>
+
+    <div class="maniobra" style="border-left-color: var(--red);">
+      <div class="titulo">Miopatías Inflamatorias (Polimiositis / Dermatomiositis)</div>
+      <div class="grid-2">
+        <div class="campo"><label>Presentación</label><p>Debilidad muscular proximal (no puede peinarse, subir escaleras). Disfagia. Compromiso respiratorio.</p></div>
+        <div class="campo"><label>Dermatomiositis — lesiones típicas</label><p>Eritema heliotropo (párpados), pápulas de Gottron (MCF/IFP), signo en V, manos de mecánico.</p></div>
+        <div class="campo"><label>Diagnóstico</label><p>CPK elevada, EMG miogénico, biopsia muscular.</p></div>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<script>
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('nav ul li a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 80) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+</script>
+
+</body>
+</html>
